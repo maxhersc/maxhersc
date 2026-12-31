@@ -2,9 +2,7 @@
 
 Building **[Intuition CAD](https://github.com/maxhersc/intuition-cad)** — an MCP that lets coding agents design parts and verify them with simulations across structure, motion, heat, thrust, and drag.
 
-I'm interested in agent tooling, robotics, CAD, and software that checks its work against the physical world.
-
-Previously built **[D.E.A.T.H.](https://devpost.com/software/d-e-a-t-h-digital-enforcement-and-tactical-hover-unit)**, an autonomous AI drone, and **[Synapse](https://github.com/maxhersc/Synapse)**, a multi-agent research system.
+I'm interested in AI, ML, robotics, and CAD
 
 [Intuition CAD](https://github.com/maxhersc/intuition-cad) · [Website](https://ai-cad-website.vercel.app) · [X](https://x.com/maxherscovitch)
 
