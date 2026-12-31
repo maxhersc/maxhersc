@@ -1,16 +1,14 @@
-## Hi there 👋
+# Max Herscovitch
 
-<!--
-**maxhersc/maxhersc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building **[Intuition CAD](https://github.com/maxhersc/intuition-cad)** — an MCP that lets coding agents design parts and verify them with simulations across structure, motion, heat, thrust, and drag.
 
-Here are some ideas to get you started:
+I'm interested in agent tooling, robotics, CAD, and software that checks its work against the physical world.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Previously built **[D.E.A.T.H.](https://devpost.com/software/d-e-a-t-h-digital-enforcement-and-tactical-hover-unit)**, an autonomous AI drone, and **[Synapse](https://github.com/maxhersc/Synapse)**, a multi-agent research system.
+
+[Intuition CAD](https://github.com/maxhersc/intuition-cad) · [Website](https://ai-cad-website.vercel.app) · [X](https://x.com/maxherscovitch)
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=maxhersc&show_icons=true&hide_border=true" alt="Max's GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maxhersc&layout=compact&hide_border=true" alt="Max's most used languages" />
+</p>
