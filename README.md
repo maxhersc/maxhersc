@@ -9,6 +9,6 @@ Previously built **[D.E.A.T.H.](https://devpost.com/software/d-e-a-t-h-digital-e
 [Intuition CAD](https://github.com/maxhersc/intuition-cad) · [Website](https://ai-cad-website.vercel.app) · [X](https://x.com/maxherscovitch)
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=maxhersc&show_icons=true&hide_border=true" alt="Max's GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maxhersc&layout=compact&hide_border=true" alt="Max's most used languages" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=maxhersc&show_icons=true&hide_border=true" alt="Max's GitHub stats" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=maxhersc&layout=compact&hide_border=true" alt="Max's most used languages" />
 </p>
